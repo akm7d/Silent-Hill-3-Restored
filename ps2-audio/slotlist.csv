@@ -1,0 +1,379 @@
+slot,se_id,type,bank,program,note,volume,vag,vag_rate,ps2_rate,other_banks,evidence,conflict,ps2_voll,ps2_volr
+0,,reserved,,,,,,,,,reserved,,,
+1,10000,tvag,SD.BIN,0,36,70,120,15680,16605.5,,rule-only pc-code-aligned(x13),,8558,8558
+2,10001,tvag,SD.BIN,0,37,60,46,22050,22043.0,,pc-audio-medium(0.994),,7317,7317
+3,10002,tvag,SD.BIN,0,38,60,105,15680,15679.7,,pc-audio-medium(0.987) ref-pack-bitexact,,7317,7317
+4,10003,tvag,SD.BIN,0,39,45,110,22050,31183.6,,pc-audio-medium(0.995),,5457,5457
+5,10004,tvag,SD.BIN,0,40,88,84,22050,20800.8,,pc-audio-medium(0.989),,10790,10790
+6,10005,tvag,SD.BIN,0,41,40,117,22050,20800.8,,pc-audio-medium(0.992),,4837,4837
+7,10006,tvag,SD.BIN,0,43,50,119;119,22050;22050,18539.1;14707.0,,ref-pack-bitexact,,6077;6077,6077;6077
+8,10008,tvag,SD.BIN,0,44,127,113,20000,19992.2,,ref-pack-bitexact,,15627,15627
+9,10009,tvag,SD.BIN,0,45,127,32,20000,19992.2,,pc-audio-medium(0.977) ref-pack-bitexact,,15627,15627
+10,10010,tvag,SD.BIN,0,46,90,89,20000,19992.2,,ref-pack-bitexact,,11038,11038
+11,11000,tvag,SD.BIN,1,16,127,71,22050,23355.5,,ref-pack-bitexact,,15627,15627
+12,11001,tvag,SD.BIN,1,4,110,96,22050,22043.0,,pc-audio-medium(0.986) ref-pack-bitexact,,13519,13519
+13,11002,tvag,SD.BIN,1,24,50,35,28524,28523.4,,pc-audio-medium(0.994) ref-pack-bitexact,,6077,6077
+14,11003,tvag,SD.BIN,1,34,105,37,20000,19992.2,,ref-pack-bitexact,,12899,12899
+15,11004,tvag,SD.BIN,1,44,70,55,22050,23355.5,,ref-pack-bitexact,,8558,8558
+16,11005,tvag,SD.BIN,1,54,127,69,22050,22043.0,,ref-pack-bitexact,,15627,15627
+17,11006,tvag,SD.BIN,1,64,100,67,22050,24750.0,,rule-only pc-order-pinned(13..18) pc-waveform(0.989 vs 0.493),,12279,12279
+18,11007,tvag,SD.BIN,1,74,127,54,22050,20800.8,,pc-audio-medium(0.992) ref-pack-bitexact,,15627,15627
+19,11008,tvag,SD.BIN,1,84,127,40,22050,22043.0,,pc-audio-medium(0.981),,15627,15627
+20,11009,tvag,SD.BIN,1,94,100,78,22050,22043.0,,pc-audio-medium(0.983),,12279,12279
+21,11010,tvag,SD.BIN,1,101,70,97,16800,16793.0,,pc-audio-medium(0.976),,8558,8558
+22,11011,tvag,SD.BIN,1,102,80,94,16800,16793.0,,rule-only pc-code-set(52/52),,9798,9798
+23,11012,tvag,SD.BIN,1,103,127,115,16800,16793.0,,rule-only pc-code-set(52/52),,15627,15627
+24,11013,tvag,SD.BIN,1,104,127,54,22050,16511.7,,ref-pack-bitexact,,15627,15627
+25,11014,tvag,SD.BIN,1,105,70,35,28524,23976.6,,pc-audio-medium(0.991) ref-pack-bitexact,,8558,8558
+26,11015,tvag,SD.BIN,1,106,70,103,16800,16793.0,,rule-only pc-code-set(52/52),,8558,8558
+27,11016,tvag,SD.BIN,1,107,90,104,16800,16793.0,,rule-only pc-code-set(52/52),,11038,11038
+28,11017,tvag,SD.BIN,2,24,100,29,22050,22043.0,,pc-audio-medium(0.975) ref-pack-bitexact,,12279,12279
+29,11018,tvag,SD.BIN,2,25,127,74,24585,24574.2,,pc-audio-medium(0.989),,15627,15627
+30,11019,tvag,SD.BIN,2,26,127,48,24585,24574.2,,pc-audio-medium(0.993) ref-pack-bitexact,,15627,15627
+31,11020,tvag,SD.BIN,2,27,127,82,25254,25253.9,,pc-audio-medium(0.993) ref-pack-bitexact,,15627,15627
+32,11021,tvag,SD.BIN,2,28,127,51,25254,25253.9,,pc-audio-medium(0.993) ref-pack-bitexact,,15627,15627
+33,11022,tmid,SD.BIN,127,0,0,,,,,rule-only pc-code-set(52/52),,,
+34,11023,tvag,SD.BIN,3,54,70,61,22000,19593.8,,ref-pack-bitexact,,8558,8558
+35,11024,tvag,SD.BIN,3,21,127,75,25254,25253.9,,rule-only pc-code-set(52/52),,15627,15627
+36,11025,tvag,SD.BIN,3,22,110,91,25254,25253.9,,rule-only pc-code-set(52/52),,13519,13519
+37,11026,tvag,SD.BIN,3,23,127,118,25254,25253.9,,ref-pack-bitexact,,15627,15627
+38,11027,tvag,SD.BIN,3,24,127,87,25254,25253.9,,pc-audio-medium(0.992),,15627,15627
+39,11028,tvag,SD.BIN,3,25,127,50,25254,25253.9,,pc-audio-medium(0.993) ref-pack-bitexact,,15627,15627
+40,11029,tvag,SD.BIN,3,26,127,109,25254,26753.9,,ref-pack-bitexact,,15627,15627
+41,11030,tvag,SD.BIN,3,27,127,112,25254,25253.9,,pc-audio-medium(0.993) ref-pack-bitexact,,15627,15627
+42,11031,tvag,SD.BIN,4,24,127,16,22050,22043.0,,pc-audio-medium(0.987),,15627,15627
+43,11032,tvag,SD.BIN,1,114,100,101,22050,29425.8,,ref-pack-bitexact,,12279,12279
+44,11033,tvag,SD.BIN,3,29,100,44,22050,23355.5,,pc-audio-medium(0.994) ref-pack-bitexact,,12279,12279
+45,11034,tvag,SD.BIN,1,108,90,108,22050,22043.0,,ref-pack-bitexact,,11038,11038
+46,11035,tvag,SD.BIN,1,109,90,95,22050,19640.6,,rule-only pc-code-set(52/52),,11038,11038
+47,11036,tvag,SD.BIN,1,110,127,64,22050,22043.0,,pc-audio-medium(0.993),,15627,15627
+48,11037,tvag,SD.BIN,3,49,110,22,23585,23578.1,,pc-audio-medium(0.986) ref-pack-bitexact,,13519,13519
+49,11038,tvag,SD.BIN,3,51,127,102,22050,22043.0,,pc-audio-medium(0.990) ref-pack-bitexact,,15627,15627
+50,11039,tvag,SD.BIN,3,33,127,66,20000,18867.2,,pc-audio-medium(0.974) ref-pack-bitexact,,15627,15627
+51,11040,tvag,SD.BIN,3,33,105,66,20000,18867.2,,pc-audio-medium(0.974) ref-pack-bitexact,,12899,12899
+52,11041,tvag,SD.BIN,4,26,40,80,22050,18539.1,,pc-audio-medium(0.990),,4837,4837
+53,11042,tvag,SD.BIN,3,52,127,72,22050,22043.0,,pc-audio-medium(0.985) ref-pack-bitexact,,15627,15627
+54,11043,tvag,SD.BIN,3,34,50,62,25200,25195.3,,pc-audio-medium(0.983) ref-pack-bitexact,,6077,6077
+55,11044,tvag,SD.BIN,4,23,60,122,22050,22043.0,,ref-pack-bitexact,,7317,7317
+56,11045,tvag,SD.BIN,3,21,127,75,25254,25253.9,,pc-audio-medium(0.991),,15627,15627
+57,11046,tvag,SD.BIN,3,22,110,91,25254,25253.9,,pc-audio-medium(0.986),,13519,13519
+58,11047,tvag,SD.BIN,3,22,110,91,25254,25253.9,,rule-only pc-code-set(52/52),,13519,13519
+59,11048,tvag,SD.BIN,3,39,95,24,22050,22043.0,,pc-audio-medium(0.994) ref-pack-bitexact,,11658,11658
+60,11049,tmid,SD.BIN,110,0,0,,,,,rule-only pc-code-set(52/52),,,
+61,11050,tvag,SD.BIN,3,40,127,112,25254,26753.9,,ref-pack-bitexact,,15627,15627
+62,11051,tvag,SD.BIN,3,50,127,116,19852,17683.6,,ref-pack-bitexact,,15627,15627
+63,11053,tvag,SD.BIN,3,53,127,99,22050,22043.0,,pc-audio-medium(0.995) ref-pack-bitexact,,15627,15627
+64,11054,tvag,SD.BIN,3,55,80,58;58,22050;22050,22043.0;22089.8,,ref-pack-bitexact,,9798;9798,9798;9798
+65,11055,tvag,SD.BIN,3,56,90,23;23,22050;22050,27773.4;25886.7,,pc-audio-medium(0.986) ref-pack-bitexact,,11038;11038,11038;11038
+66,11056,tvag,SD.BIN,2,32,127,18,22050,22043.0,,pc-audio-medium(0.993) ref-pack-bitexact,,15627,15627
+67,11057,tvag,SD.BIN,2,33,127,79,22050,22043.0,,pc-audio-medium(0.993) ref-pack-bitexact,,15627,15627
+68,11058,tvag,SD.BIN,2,34,127,56,22050,22043.0,,pc-audio-medium(0.992),,15627,15627
+69,11059,tvag,SD.BIN,2,28,127,51,25254,25253.9,,pc-audio-medium(0.993) ref-pack-bitexact,,15627,15627
+70,11060,tvag,SD.BIN,3,57,100,42,20000,19992.2,,ref-pack-bitexact,,12279,12279
+71,11061,tvag,SD.BIN,3,58,110,63,22050,22043.0,,ref-pack-bitexact,,13519,13519
+72,11062,tvag,SD.BIN,3,59,100,114,18585,18574.2,,pc-audio-medium(0.994) ref-pack-bitexact,,12279,12279
+73,11063,tvag,SD.BIN,3,60,127,92,22050,22043.0,,ref-pack-bitexact,,15627,15627
+74,11064,tvag,SD.BIN,3,61,127,121,22050,22043.0,,ref-pack-bitexact,,15627,15627
+75,11065,tvag,SD.BIN,3,62,127,106,22050,22043.0,,ref-pack-bitexact,,15627,15627
+76,11066,tvag,SD.BIN,3,63,127,83,22050,22043.0,,pc-audio-medium(0.991) ref-pack-bitexact,,15627,15627
+77,11067,tvag,SD.BIN,3,64,127,3;3,25233;25233,25230.5;31793.0,,ref-pack-bitexact,,15627;15627,15627;15627
+78,11068,tvag,SD.BIN,3,62,127,106,22050,22043.0,,ref-pack-bitexact,,15627,15627
+79,11069,tvag,SD.BIN,3,48,90,85,22050,20800.8,,ref-pack-bitexact,,11038,11038
+80,11070,tvag,SD.BIN,4,27,127,88,18250,17214.8,,ref-pack-bitexact,,15627,15627
+81,11071,tvag,SD.BIN,3,18,100,30,25254,25253.9,,pc-audio-medium(0.992) ref-pack-bitexact,,12279,12279
+82,11072,tvag,SD.BIN,3,19,127,109,25254,26753.9,,pc-audio-medium(0.993) ref-pack-bitexact,,15627,15627
+83,11073,tvag,SD.BIN,3,20,127,112,25254,26753.9,,pc-audio-medium(0.992) ref-pack-bitexact,,15627,15627
+84,11074,tmid,SD.BIN,110,0,0,,,,,rule-only pc-data-table(75/75),,,
+85,11075,tvag,SD.BIN,3,65,100,107,20000,19992.2,,ref-pack-bitexact,,12279,12279
+86,11076,tvag,SD.BIN,6,54,110,15;15,22050;22050,18539.1;23355.5,,ref-pack-bitexact,,13519;12251,12251;13519
+87,11077,tvag,SD.BIN,2,36,70,26,22050,22043.0,,pc-audio-medium(0.990) ref-pack-bitexact,,8558,8558
+88,11078,tvag,SD.BIN,2,37,105,90,20000,19992.2,,pc-audio-medium(0.983),,12899,12899
+89,11079,tvag,SD.BIN,4,50,70,53;53,19972;19972,16781.2;22418.0,,rule-only pc-code-aligned(x1),,8558;8558,8558;8558
+90,11080,tvag,SD.BIN,4,51,110,21;21,22024;22024,22019.5;22523.4,,pc-audio-medium(0.973),,13519;13519,13519;13519
+91,11081,tvag,SD.BIN,4,52,100,19,20000,19992.2,,rule-only pc-order-pinned(90..96) pc-waveform(0.791 vs 0.209),,12279,12279
+92,11082,tvag,SD.BIN,4,53,70,14;14,20000;20000,19992.2;20918.0,,ref-pack-bitexact,,8558;4546,4546;8558
+93,11083,tvag,SD.BIN,4,54,100,8;8,20000;20000,19992.2;25195.3,,ref-pack-bitexact,,12279;12279,12279;12279
+94,11084,tvag,SD.BIN,4,55,80,27,20000,19992.2,,ref-pack-bitexact,,9798,9798
+95,11088,tvag,SD.BIN,4,59,90,5,20000,19992.2,,ref-pack-bitexact,,11038,11038
+96,11089,tvag,SD.BIN,4,60,80,10,20000,19992.2,,pc-audio-medium(0.974) ref-pack-bitexact,,9798,9798
+97,19000,tvag,SD.BIN,6,24,127,36,22050,22043.0,,pc-audio-medium(0.992),,15627,15627
+98,19001,tvag,SD.BIN,6,25,127,45,22050,22043.0,,pc-audio-medium(0.990),,15627,15627
+99,19002,tvag,SD.BIN,6,26,127,60,22050,22043.0,,rule-only pc-data-table(75/75),,15627,15627
+100,19003,tvag,SD.BIN,6,27,127,98,22050,22043.0,,pc-audio-medium(0.992) ref-pack-bitexact,,15627,15627
+101,19004,tvag,SD.BIN,6,28,127,47,22050,22043.0,,pc-audio-medium(0.993),,15627,15627
+102,19005,tvag,SD.BIN,6,29,127,2,22050,22043.0,,pc-audio-medium(0.993),,15627,15627
+103,19006,tvag,SD.BIN,6,30,127,20,22050,22043.0,,pc-audio-medium(0.994),,15627,15627
+104,19007,tvag,SD.BIN,6,31,127,76,22050,22043.0,,pc-audio-medium(0.995),,15627,15627
+105,19008,tvag,SD.BIN,6,32,127,41,22050,22043.0,,pc-audio-medium(0.994),,15627,15627
+106,19009,tvag,SD.BIN,6,33,127,43,22050,22043.0,,pc-audio-medium(0.993),,15627,15627
+107,19010,tvag,SD.BIN,6,39,127,13,18575,18574.2,,rule-only pc-data-table(75/75),,15627,15627
+108,19011,tvag,SD.BIN,6,40,127,12,22050,22043.0,,pc-audio-medium(0.993),,15627,15627
+109,19012,tvag,SD.BIN,6,41,127,28,22050,27773.4,,pc-audio-medium(0.993),,15627,15627
+110,19013,tvag,SD.BIN,6,42,127,31,22050,22043.0,,pc-audio-medium(0.986) ref-pack-bitexact,,15627,15627
+111,19014,tvag,SD.BIN,6,43,127,68,22050,29425.8,,rule-only pc-data-table(75/75),,15627,15627
+112,19015,tvag,SD.BIN,6,44,127,9,22050,20800.8,,pc-audio-medium(0.991),,15627,15627
+113,19016,tvag,SD.BIN,6,45,127,11,22050,20800.8,,pc-audio-medium(0.995),,15627,15627
+114,19017,tvag,SD.BIN,6,46,127,33,22050,22043.0,,pc-audio-medium(0.993),,15627,15627
+115,19018,tvag,SD.BIN,6,47,127,77,22050,19640.6,,pc-audio-medium(0.991),,15627,15627
+116,19019,tvag,SD.BIN,6,48,127,39,20000,18867.2,,rule-only pc-data-table(75/75),,15627,15627
+117,19020,tvag,SD.BIN,6,49,127,25,22050,22043.0,,pc-audio-medium(0.993) ref-pack-bitexact,,15627,15627
+118,19021,tvag,SD.BIN,6,50,127,49,22050,22043.0,,pc-audio-medium(0.993),,15627,15627
+119,19022,tvag,SD.BIN,6,51,127,73,22050,22043.0,,pc-audio-medium(0.995) ref-pack-bitexact,,15627,15627
+120,19023,tvag,SD.BIN,6,34,127,65,22050,22043.0,,pc-audio-medium(0.994),,15627,15627
+121,19024,tvag,SD.BIN,6,35,127,52,22050,22043.0,,rule-only pc-data-table(75/75),,15627,15627
+122,19025,tvag,SD.BIN,6,36,127,70,22050,22043.0,,pc-audio-medium(0.990) ref-pack-bitexact,,15627,15627
+123,19026,tvag,SD.BIN,6,37,127,57,22050,22043.0,,pc-audio-medium(0.994),,15627,15627
+124,19027,tvag,SD.BIN,6,38,127,59,22050,23355.5,,pc-audio-medium(0.995),,15627,15627
+125,19028,tvag,SD.BIN,6,52,127,86,22050,22043.0,,pc-audio-medium(0.993) ref-pack-bitexact,,15627,15627
+126,19029,tvag,SD.BIN,6,53,127,81,22050,22043.0,,pc-audio-medium(0.996) ref-pack-bitexact,,15627,15627
+127,19030,tvag,SD.BIN,4,10,110,4,22050,22043.0,,pc-audio-medium(0.994) ref-pack-bitexact,,13519,13519
+128,19031,tvag,SD.BIN,4,11,110,7,22027,22019.5,,pc-audio-medium(0.995),,13519,13519
+129,19032,tvag,SD.BIN,4,12,110,17,22050,22043.0,,pc-audio-medium(0.994) ref-pack-bitexact,,13519,13519
+130,19033,tvag,SD.BIN,4,13,100,100,22050,22043.0,,ref-pack-bitexact,,12279,12279
+131,10007,tvag,start,0,60,127,0,44100,44097.7,,pc-audio-high(0.991),,15627,15627
+132,10011,tvag,start,0,101,127,1,20000,19992.2,,pc-audio-high(0.986),,15627,15627
+133,12000,tvag,mall_b_1f,0,1,50,1,22050,22043.0,mall_f_1f,pc-audio-high(0.993),,6077,6077
+134,12001,tvag,mall_b_1f,0,2,127,2,22050,22043.0,mall_f_1f,pc-audio-high(0.995),,15627,15627
+135,12002,tvag,mall_f_1f,0,3,110,2,22050,22043.0,,pc-audio-high(0.994) ref-pack-bitexact,,13519,13519
+136,12100,tvag,mall_f_2f,0,1,90,0,22050,22043.0,,ref-pack-bitexact,,11038,11038
+137,12101,tvag,mall_f_2f,0,2,110,1,22050,16511.7,,pc-audio-high(0.986) ref-pack-bitexact,,13519,13519
+138,12102,tvag,mall_f_2f,0,3,110,2,22050,24750.0,,pc-audio-high(0.994) ref-pack-bitexact,,13519,13519
+139,12202,tvag,mall_b_1f,0,50,100,3,22050,22043.0,,pc-audio-high(0.994) ref-pack-bitexact,,12279,12279
+140,12203,tvag,mall_b_1f,0,3,110,4,22050,24750.0,,pc-audio-high(0.993) ref-pack-bitexact,,13519,13519
+141,12204,tvag,mall_b_1f,0,4,100,5,22050,22043.0,,pc-audio-high(0.996) ref-pack-bitexact,,12279,12279
+142,12300,tvag,mall_b_2f,0,1,127,0,22050,22043.0,,pc-audio-high(0.990) ref-pack-bitexact,,15627,15627
+143,12301,tvag,mall_b_2f,1,5,100,1,28471,28464.8,,pc-audio-medium(0.982),,12279,12279
+144,12302,tvag,mall_b_2f,0,70,100,2,22050,22043.0,mall_b_1f,pc-audio-high(0.991) ref-pack-bitexact,,12279,12279
+145,12303,tvag,mall_b_2f,0,10,90,3;3,22030;22030,22019.5;16500.0,,pc-audio-medium(0.975) ref-pack-bitexact,,11038;11038,11038;11038
+146,12304,tvag,mall_b_2f,0,2,127,4,22050,22043.0,,pc-audio-high(0.990) ref-pack-bitexact,,15627,15627
+147,12400,tvag,mall_b_3f,0,1,127,0,22050,22043.0,,ref-pack-bitexact,,12279,12279
+148,12500,tvag,subway_s,0,1,127,0,32000,31992.2,,pc-audio-high(0.991) ref-pack-bitexact,,15627,15627
+149,12501,tvag,subway_s,0,2,110,1,22050,22043.0,,pc-audio-high(0.994) ref-pack-bitexact,,13519,13519
+150,12502,tvag,subway_s,0,3,125,2,22050,22043.0,,pc-audio-high(0.990) ref-pack-bitexact,,15379,15379
+151,12600,tvag,subway_p,0,1,127,0,22050,22043.0,,ref-pack-bitexact,,15627,15627
+152,12601,tvag,subway_p,0,60,127,1,22050,22043.0,,pc-audio-high(0.994),,15627,15627
+153,12602,tvag,subway_p,0,120,80,2,22000,21996.1,sewer_l,pc-audio-high(0.990) ref-pack-bitexact,,9798,9798
+154,12700,tvag,subway_train,0,2,127,1,22050,22043.0,,pc-audio-high(0.994),,15627,15627
+155,12701,tvag,subway_train,0,1,127,0,22050,22043.0,,pc-audio-high(0.994),,15627,15627
+156,12800,tvag,sewer_u,0,1,110,0,22050,22043.0,,pc-audio-high(0.992) ref-pack-bitexact,,13519,13519
+157,12801,tvag,sewer_u,0,2,127,1,20000,19992.2,,ref-pack-bitexact,,15627,15627
+158,12802,tvag,sewer_u,0,3,100,2;2,22047;22047,18527.3;14707.0,,ref-pack-bitexact,,12279;10360,10360;12279
+159,12901,tvag,sewer_l,0,10,127,1,22050,24750.0,,pc-audio-high(0.995) ref-pack-bitexact,,15627,15627
+160,13000,tmid,build_const,127,0,0,,,,,rule-only pc-code-consistent,,,
+161,13001,tvag,build_const,0,20,100,2,22050,22043.0,,pc-audio-high(0.992) ref-pack-bitexact,,12279,12279
+162,13002,tvag,build_const,0,32,127,3,20000,19992.2,,ref-pack-bitexact,,15627,15627
+163,13003,tvag,build_const,0,34,60,5,19562,17425.8,build_f_3f;build_f_5f,ref-pack-bitexact,,7317,7317
+164,13004,tvag,build_const,0,33,80,4,19562,19558.6,build_f_3f;build_f_5f,ref-pack-bitexact,,9798,9798
+165,13200,tvag,build_f_3f,0,10,127,0;0;0,32000;32000;32000,31992.2;31582.0;26894.5,build_f_5f,ref-pack-bitexact,,15627;8302;15627,8302;15627;15627
+166,13400,tvag,build_b_1f,1,10,127,0,22050,22043.0,,pc-audio-high(0.993) ref-pack-bitexact,,15627,15627
+167,13401,tvag,build_b_1f,1,11,127,1,22050,22043.0,,pc-audio-high(0.991) ref-pack-bitexact,,15627,15627
+168,13402,tvag,build_b_1f,1,12,127,2,22050,22043.0,,pc-audio-high(0.991) ref-pack-bitexact,,15627,15627
+169,13403,tvag,build_b_1f,1,15,127,5,22050,22043.0,,pc-audio-high(0.993),,15627,15627
+170,13404,tvag,build_b_1f,1,13,127,3,22050,22043.0,,pc-audio-high(0.992),,15627,15627
+171,13405,tvag,build_b_1f,1,14,127,4,22050,22043.0,,pc-audio-high(0.992) ref-pack-bitexact,,15627,15627
+172,13500,tvag,build_b_2f,0,1,100,0,22050,22043.0,,pc-audio-medium(0.969) ref-pack-bitexact,,12279,12279
+173,13501,tvag,build_b_2f,0,2,100,1,22050,22043.0,,pc-audio-high(0.991) ref-pack-bitexact,,12279,12279
+174,13502,tvag,build_b_2f,0,70,100,2;2,22049;22049,11015.6;8742.2,build_b_4f,rule-only pc-code-consistent,,12279;12279,12279;12279
+175,13503,tvag,build_b_2f,0,3,100,3,20000,19992.2,,pc-audio-high(0.973),,12279,12279
+176,13600,tvag,build_b_4f,0,10,127,0,22050,22043.0,build_b_5f,pc-audio-high(0.989) ref-pack-bitexact,,15627,15627
+177,13601,tvag,build_b_4f,0,11,100,1,20000,19992.2,build_b_5f,ref-pack-bitexact,,12279,12279
+178,13602,tvag,build_b_4f,0,12,100,2,20000,19992.2,build_b_5f,ref-pack-bitexact,,12279,12279
+179,14400,tvag,hospital_f_1f,0,1,127,0,22050,22043.0,,pc-audio-high(0.994) ref-pack-bitexact,,15627,15627
+180,14500,tvag,hospital_f_2f,0,2,127,0,22050,22043.0,,ref-pack-bitexact,,15627,15627
+181,14501,tvag,hospital_f_2f,0,1,127,1,22050,22043.0,,ref-pack-bitexact,,15627,15627
+182,14502,tvag,hospital_f_2f,0,3,127,2,35203,35191.4,,pc-audio-medium(0.967) ref-pack-bitexact,,15627,15627
+183,14503,tvag,hospital_f_2f,0,4,127,3,22500,23835.9,hospital_f_3f,ref-pack-bitexact,,15627,15627
+184,14504,tvag,hospital_f_2f,0,20,110,4,22050,22043.0,hospital_b_2f,pc-audio-high(0.995) ref-pack-bitexact,,13519,13519
+185,14505,tvag,hospital_f_2f,0,21,120,5,22050,27773.4,,pc-audio-high(0.979) ref-pack-bitexact,,14759,14759
+186,14600,tvag,hospital_f_3f,0,10,100,1,31997,31992.2,,pc-audio-high(0.994) ref-pack-bitexact,,12279,12279
+187,14700,tvag,hospital_f_bf,0,10,90,0,22045,24738.3,,pc-audio-high(0.995) ref-pack-bitexact,,11038,11038
+188,14800,tvag,hospital_turn,0,5,127,0,22050,22043.0,,pc-audio-high(0.996) ref-pack-bitexact,,15627,15627
+189,15000,tvag,hospital_b_2f,0,10,90,0,31994,31992.2,,pc-audio-high(0.992),,11038,11038
+190,15001,tvag,hospital_b_2f,0,21,90,2,18000,14285.2,,ref-pack-bitexact,,11038,11038
+191,15002,tvag,hospital_b_2f,0,22,110,3;3,18576;18576,18574.2;13910.2,,rule-only pc-loop-table,,13519;13519,13519;13519
+192,15100,tvag,hospital_b_3f,0,2,127,0,22050,22043.0,,ref-pack-bitexact,,15627,15627
+193,15101,tvag,hospital_b_3f,0,1,127,1,22050,22043.0,,pc-audio-high(0.994) ref-pack-bitexact,,15627,15627
+194,15102,tvag,hospital_b_3f,0,3,110,2;2,22034;22034,22031.2;26191.4,,pc-audio-medium(0.979),,13519;13519,13519;13519
+195,15103,tvag,hospital_b_3f,0,4,111,3,22050,22043.0,,pc-audio-high(0.994) ref-pack-bitexact,,13643,13643
+196,15104,tvag,hospital_b_3f,0,5,50,4;4,22040;22040,22031.2;18527.3,church_l,rule-only pc-loop-table,,6077;6077,6077;6077
+197,15105,tvag,hospital_b_3f,0,6,80,5,22050,22043.0,church_l,pc-audio-high(0.994),,9798,9798
+198,15106,tvag,hospital_b_3f,0,7,105,6,22050,22043.0,,pc-audio-high(0.995) ref-pack-bitexact,,12899,12899
+199,15200,tvag,amuse_w,0,100,100,0;0,22037;22037,24726.6;29414.1,,rule-only pc-loop-table,,8442;12279,12279;8442
+200,15201,tvag,amuse_w,0,101,127,1,22050,22043.0,,pc-audio-high(0.992) ref-pack-bitexact,,15627,15627
+201,15202,tvag,amuse_w,0,20,127,2;2,20000;20000,19992.2;23484.4,,ref-pack-bitexact,,10744;15627,15627;10744
+202,15203,tvag,amuse_w,0,5,110,3,22050,26214.8,,rule-only pc-order-pinned(200..203) pc-waveform(0.955 vs 0.365),,13519,13519
+203,15300,tvag,amuse_e,0,1,100,0,22050,22043.0,church_u,pc-audio-high(0.994) ref-pack-bitexact,,12279,12279
+204,15301,tvag,amuse_e,0,2,80,1,22050,22043.0,,ref-pack-bitexact,,9798,9798
+205,15302,tvag,amuse_e,0,15,100,2,19562,19558.6,,ref-pack-bitexact,,12279,12279
+206,15303,tvag,amuse_e,0,21,127,3,32000,31992.2,,pc-audio-high(0.998) ref-pack-bitexact,,15627,15627
+207,15304,tvag,amuse_e,0,22,127,4,20000,19992.2,,pc-audio-high(0.982),,15627,15627
+208,15305,tvag,amuse_e,0,23,30,5,22050,22043.0,,pc-audio-high(0.994),,3596,3596
+209,15306,tvag,amuse_e,0,24,127,6;6,20000;20000,17812.5;19992.2,,ref-pack-bitexact,,10744;15627,15627;10744
+210,15307,tvag,amuse_e,0,25,70,7;7,19990;19990,19980.5;25183.6,,pc-audio-medium(0.973),,8558;8558,8558;8558
+211,15308,tvag,amuse_e,0,26,90,8,20000,19992.2,,ref-pack-bitexact,,11038,11038
+212,15309,tvag,amuse_e,0,27,110,9,20000,19992.2,,pc-audio-high(0.990),,13519,13519
+213,15400,tvag,amuse_s,2,5,127,0,22050,22043.0,,pc-audio-high(0.995),,15627,15627
+214,15401,tvag,amuse_s,2,15,127,1;1,22050;22050,22043.0;29425.8,,pc-audio-medium(0.973),,15627;15627,15627;15627
+215,15600,tvag,church_u,0,55,100,1,19000,18996.1,church_l,ref-pack-bitexact,,12279,12279
+216,15601,tvag,church_u,0,61,127,2,22050,22043.0,church_l,pc-audio-high(0.990) ref-pack-bitexact,,15627,15627
+217,15602,tvag,hospital_b_1f,0,61,127,0,22050,22043.0,church_u,pc-audio-high(0.989) ref-pack-bitexact,,15627,15627
+218,15603,tvag,church_u,0,2,110,3,20000,14976.6,,ref-pack-bitexact,,13519,13519
+219,15604,tvag,church_u,0,91,127,4;4;4,32513;32513;32513,32507.8;25804.7;21691.4,,rule-only pc-loop-table,,15627;15627;244,0;15627;15627
+220,15605,tvag,church_u,0,69,50,6,22050,22043.0,,pc-audio-high(0.994),,6077,6077
+221,15700,tvag,church_u,0,68,100,5,19000,18996.1,church_l,ref-pack-bitexact,,12279,12279
+222,15701,tvag,church_l,0,30,100,2;2,22035;22035,22031.2;12363.3,,pc-audio-medium(0.973),,12279;12279,12279;12279
+223,15702,tvag,church_l,0,90,127,4;4;4,19989;19989;19989,11214.8;14121.1;8402.3,,rule-only pc-code-consistent,,15627;6836;15627,6592;15627;15627
+224,15703,tvag,church_l,0,20,120,7,22050,22043.0,,pc-audio-high(0.984) ref-pack-bitexact,,14759,14759
+225,17000,tvag,c_aid,3,10,100,0;0,22050;22050,22043.0;18539.1,c_mand,pc-audio-high(0.984),,12279;12279,12279;12279
+226,17001,tvag,c_aid,3,1,90,1,20000,13347.7,c_mand,ref-pack-bitexact,,11038,11038
+227,17002,tvag,c_aid,3,15,90,2,22048,22043.0,c_mand,pc-audio-high(0.989),,11038,11038
+228,17003,tvag,c_aid,3,55,110,6,22050,22043.0,c_mand,pc-audio-high(0.994) ref-pack-bitexact,,13519,13519
+229,17004,tvag,c_aid,3,55,110,6,22050,22043.0,c_mand,pc-audio-high(0.992) ref-pack-bitexact,,13519,13519
+230,17005,tvag,c_aid,3,27,127,3,20000,21187.5,c_mand,ref-pack-bitexact,,15627,15627
+231,17006,tmid,c_aid,127,0,0,,,,c_mand,rule-only pc-loop-table,,,
+232,17010,tmid,c_dog,127,0,0,,,,c_one,rule-only pc-code-aligned(x1),,,
+233,17011,tmid,c_dog,100,0,0,,,,c_one,rule-only pc-code-aligned(x1),,,
+234,17012,tvag,c_dog,4,21,127,2,22050,22043.0,c_one,ref-pack-bitexact,,15627,15627
+235,17013,tvag,c_dog,4,25,100,3;3,19851;19851,19839.8;15750.0,c_one,rule-only pc-code-aligned(x1),,12279;12279,12279;12279
+236,17014,tvag,c_dog,4,31,127,4,20000,19992.2,c_one,pc-audio-high(0.986) ref-pack-bitexact,,15627,15627
+237,17015,tvag,c_dog,4,32,127,5,22050,22043.0,c_one,ref-pack-bitexact,,15627,15627
+238,17016,tvag,c_dog,4,33,100,6;6,19840;19840,19839.8;21011.7,c_one,rule-only pc-code-aligned(x1),,12279;9668,12279;9668
+239,17017,tvag,c_dog,4,34,127,7;7,20000;20000,19992.2;23777.3,c_one,pc-audio-medium(0.977) ref-pack-bitexact,,15627;15627,15627;15627
+240,17018,tvag,c_one,4,35,80,6;6,18570;18570,14730.5;17519.5,,rule-only pc-code-aligned(x2),,9798;9798,9798;9798
+241,17019,tvag,c_one,4,36,120,7,16582,16570.3,,pc-audio-medium(0.968),,14759,14759
+242,17020,tmid,c_chiken,110,0,0,,,,c_ckn,rule-only pc-loop-table,,,
+243,17021,tmid,c_chiken,127,0,0,,,,c_ckn,rule-only pc-loop-table,,,
+244,17022,tvag,c_chiken,5,25,90,2,17858,17847.7,c_ckn,pc-audio-high(0.989) ref-pack-bitexact,,11038,11038
+245,17023,tvag,c_chiken,5,35,127,3,17858,20039.1,c_ckn,ref-pack-bitexact,,15627,15627
+246,17024,tmid,c_chiken,127,0,0,,,,c_ckn,rule-only pc-loop-table,,,
+247,17025,tvag,c_chiken,5,51,127,4,18250,14484.4,c_ckn,ref-pack-bitexact,,15627,15627
+248,17026,tvag,c_chiken,5,53,127,6,22050,22043.0,c_ckn,pc-audio-high(0.996),,15627,15627
+249,17027,tvag,c_chiken,5,52,127,5,22050,22043.0,c_ckn,pc-audio-high(0.995) ref-pack-bitexact,,15627,15627
+250,17028,tvag,c_chiken,5,54,127,7,20000,19992.2,c_ckn,rule-only pc-code-arg-histogram(9/9),,15627,15627
+251,17030,tmid,c_fly,100,0,0,,,,,rule-only pc-code-aligned(x2),,,
+252,17031,tvag,c_fly,6,15,60,1;1,19992;19992,22441.4;25183.6,,pc-audio-medium(0.971),,7317;7317,7317;7317
+253,17032,tvag,c_fly,6,25,127,2,22050,22043.0,,pc-audio-high(0.996) ref-pack-bitexact,,15627,15627
+254,17033,tvag,c_fly,6,35,127,3,22050,22043.0,,pc-audio-high(0.995) ref-pack-bitexact,,15627,15627
+255,17034,tvag,c_fly,6,45,70,4;4,19993;19993,19992.2;22441.4,,rule-only pc-code-aligned(x2),,8558;8558,8558;8558
+256,17035,tvag,c_fly,6,65,80,5,22050,22043.0,,pc-audio-high(0.996) ref-pack-bitexact,,9798,9798
+257,17036,tvag,c_fly,6,65,80,5,22050,22043.0,,pc-audio-high(0.996) ref-pack-bitexact,,9798,9798
+258,17037,tvag,c_fly,6,55,127,6,20000,19992.2,,ref-pack-bitexact,,15627,15627
+259,17040,tvag,c_deb,7,31,80,1,22050,17496.1,,pc-audio-high(0.989),,9798,9798
+260,17041,tvag,c_deb,7,47,110,2,19562,21949.2,,pc-audio-high(0.991) ref-pack-bitexact,,13519,13519
+261,17042,tvag,c_deb,7,55,70,3,19562,19558.6,,pc-audio-high(0.996) ref-pack-bitexact,,8558,8558
+262,17043,tvag,c_deb,7,66,90,4,19562,20718.8,,rule-only pc-code-aligned(x5),,11038,11038
+263,17044,tmid,c_deb,110,0,0,,,,,rule-only pc-code-aligned(x1),,,
+264,17045,tvag,c_deb,7,73,100,5,19562,17425.8,,ref-pack-bitexact,,12279,12279
+265,17046,tvag,c_deb,7,82,127,6,19562,16441.4,,ref-pack-bitexact,,15627,15627
+266,17050,tvag,c_nse,8,51,40,6,19965,16781.2,,rule-only pc-code-consistent,,4837,4837
+267,17051,tmid,c_nse,110,0,0,,,,,rule-only pc-code-aligned(x1),,,
+268,17052,tvag,c_nse,8,32,127,2,20000,19992.2,,pc-audio-high(0.983) ref-pack-bitexact,,15627,15627
+269,17053,tvag,c_nse,8,33,127,3,22500,22500.0,,pc-audio-high(0.989) ref-pack-bitexact,,15627,15627
+270,17054,tvag,c_nse,8,34,127,4,22050,18539.1,,pc-audio-high(0.991) ref-pack-bitexact,,15627,15627
+271,17055,tvag,c_nse,8,45,50,5,22050,16511.7,,pc-audio-high(0.988) ref-pack-bitexact,,6077,6077
+272,17057,tvag,c_bhr,15,30,120,7,22050,22043.0,,ref-pack-bitexact,,14759,14759
+273,17058,tvag,c_bhr,15,31,120,8,22050,29425.8,,pc-audio-high(0.990) ref-pack-bitexact,,14759,14759
+274,17059,tvag,c_bhr,15,35,127,12;12,22037;22037,22031.2;18527.3,,rule-only pc-code-aligned(x2),,15627;15627,15627;15627
+275,17060,tvag,c_lie,9,5,68,0;0,19989;19989,19980.5;15855.5,,rule-only pc-code-aligned(x1),,8310;8310,8310;8310
+276,17061,tvag,c_lie,9,15,70,1;1,19981;19981,19980.5;25171.9,,pc-audio-medium(0.962),,8558;8558,8558;8558
+277,17062,tvag,c_lie,9,21,120,2;2,20000;20000,19992.2;23777.3,,pc-audio-high(0.980) ref-pack-bitexact,,14759;14759,14759;14759
+278,17063,tvag,c_lie,9,22,120,3;3,20000;20000,19992.2;25195.3,,ref-pack-bitexact,,14759;8135,14759;8135
+279,17064,tvag,c_lie,9,23,127,4,22050,22043.0,,pc-audio-high(0.994) ref-pack-bitexact,,15627,15627
+280,17065,tvag,c_lie,9,35,90,5;5,18570;18570,18562.5;24785.2,,pc-audio-medium(0.972) ref-pack-bitexact,,11038;11038,11038;11038
+281,17070,tmid,c_big,110,0,0,,,,,rule-only pc-loop-table,,,
+282,17071,tmid,c_big,127,0,0,,,,,rule-only pc-loop-table,,,
+283,17072,tvag,c_big,5,25,90,1,20000,19992.2,,rule-only pc-order-pinned(280..284) pc-waveform(0.993 vs 0.422),,11038,11038
+284,17073,tvag,c_big,5,35,127,2,20000,22441.4,,pc-audio-high(0.985),,15627,15627
+285,17074,tmid,c_big,127,0,0,,,,,rule-only pc-loop-table,,,
+286,17075,tvag,c_big,5,51,100,3,22050,14707.0,,ref-pack-bitexact,,12279,12279
+287,17076,tvag,c_big,5,53,127,5,22050,16511.7,,pc-audio-high(0.992),,15627,15627
+288,17077,tvag,c_big,5,52,127,4,22050,16511.7,,pc-audio-high(0.989) ref-pack-bitexact,,15627,15627
+289,17078,tvag,c_big,5,54,127,6,22050,22043.0,,pc-audio-high(0.995) ref-pack-bitexact,,15627,15627
+290,17080,tvag,c_smb,11,10,80,0;0,22045;22045,16511.7;22043.0,,pc-audio-medium(0.972),,9798;9798,9798;9798
+291,17081,tvag,c_smb,11,11,127,1;1,22050;22050,27773.4;20800.8,,pc-audio-high(0.986) ref-pack-bitexact,,15627;15627,15627;15627
+292,17082,tvag,c_smb,11,12,127,2;2;2,22050;22050;22050,22043.0;24750.0;18539.1,,pc-audio-medium(0.968),,6836;15627;15627,15627;6592;15627
+293,17083,tvag,c_smb,11,13,127,3,22050,22043.0,,pc-audio-high(0.994),,15627,15627
+294,17084,tvag,c_smb,11,14,127,4;4,22050;22050,22043.0;19640.6,,pc-audio-high(0.987),,15627;15627,15627;15627
+295,17085,tvag,c_smb,11,15,127,5;5,22050;22050,22043.0;29425.8,,pc-audio-high(0.987),,15627;15627,15627;15627
+296,17088,tvag,c_hpb,12,11,127,10,22050,22043.0,,pc-audio-high(0.994) ref-pack-bitexact,,15627,15627
+297,17089,tvag,c_hpb,12,12,127,11;11,22050;22050,22043.0;27773.4,,pc-audio-high(0.984),,15627;15627,15627;15627
+298,17090,tvag,c_hpb,12,1,110,0,22050,22043.0,,pc-audio-high(0.995) ref-pack-bitexact,,13519,13519
+299,17091,tvag,c_hpb,12,2,127,1,22050,22043.0,,pc-audio-high(0.993) ref-pack-bitexact,,15627,15627
+300,17092,tvag,c_hpb,12,3,127,2;2,22050;22050,22043.0;26214.8,,ref-pack-bitexact pc-code-aligned(x3),code: PC calls this slot where PS2 calls 17092; PC WAV holds the wrong recording (was: audio matches c_apb sample of 17102),15627;15627,15627;15627
+301,17093,tvag,c_hpb,12,4,127,3,22050,22043.0,,ref-pack-bitexact,,15627,15627
+302,17094,tvag,c_hpb,12,5,127,4;4,22050;22050,22043.0;26214.8,,pc-audio-high(0.987) ref-pack-bitexact,,15627;8614,15627;8614
+303,17095,tvag,c_hpb,12,6,127,5;5,22050;22050,26214.8;22043.0,,pc-audio-high(0.985) ref-pack-bitexact,,15627;15627,15627;15627
+304,17096,tvag,c_hpb,12,7,100,6;6,22029;22029,18515.6;15574.2,,pc-audio-medium(0.979) ref-pack-bitexact,,12279;12279,12279;12279
+305,17097,tvag,c_hpb,12,8,127,7,22050,22043.0,,pc-audio-high(0.993) ref-pack-bitexact,,15627,15627
+306,17098,tvag,c_hpb,12,9,110,8;8,22050;22050,22043.0;20800.8,,ref-pack-bitexact,,11406;13519,13519;9294
+307,17099,tvag,c_hpb,12,10,100,9;9,22036;22036,22031.2;24726.6,,ref-pack-bitexact,,12279;12279,12279;12279
+308,17100,tvag,c_apb,14,10,80,0,22050,16511.7,,ref-pack-bitexact,,9798,9798
+309,17101,tvag,c_apb,14,11,80,1,22043,19628.9,,ref-pack-bitexact,,9798,9798
+310,17102,tvag,c_apb,14,12,127,2,22050,22043.0,,pc-audio-high(0.996) ref-pack-bitexact,,15627,15627
+311,17103,tvag,c_apb,14,13,80,3;3,22046;22046,13101.6;11015.6,,rule-only pc-code-aligned(x2),,9798;9798,9798;9798
+312,17104,tvag,c_apb,14,15,127,5,22050,22043.0,,pc-audio-high(0.992) ref-pack-bitexact,,15627,15627
+313,17105,tvag,c_apb,14,14,110,4;4,22050;22050,27773.4;26214.8,,pc-audio-high(0.990) ref-pack-bitexact,,13519;7452,13519;7452
+314,17106,tvag,c_apb,14,16,127,6,22050,22043.0,,pc-audio-high(0.995) ref-pack-bitexact,,15627,15627
+315,17107,tvag,c_apb,14,17,60,7,22050,22043.0,,pc-audio-high(0.995) ref-pack-bitexact,,7317,7317
+316,17110,tvag,c_bhr,15,10,80,0,22050,22043.0,,pc-audio-high(0.989),,9798,9798
+317,17111,tvag,c_bhr,15,13,127,3,22050,22043.0,,pc-audio-high(0.994) ref-pack-bitexact,,15627,15627
+318,17112,tvag,c_bhr,15,22,110,4,25254,25253.9,,pc-audio-medium(0.988),,13519,13519
+319,17113,tvag,c_bhr,15,21,127,5,25254,25253.9,,rule-only pc-code-aligned(x1),,15627,15627
+320,17114,tvag,c_bhr,15,14,127,6,22050,23355.5,,pc-audio-medium(0.994) ref-pack-bitexact,,15627,15627
+321,17115,tvag,c_bhr,15,11,127,1;1,22050;22050,22043.0;19640.6,,pc-audio-high(0.978) ref-pack-bitexact,,15627;13185,13185;15627
+322,17116,tvag,c_bhr,15,12,127,2,22050,22043.0,,pc-audio-high(0.993) ref-pack-bitexact,,15627,15627
+323,17117,tvag,c_bhr,15,32,110,9,22050,26214.8,,pc-audio-high(0.996) ref-pack-bitexact,,13519,13519
+324,17118,tvag,c_bhr,15,34,127,11,22050,22043.0,,pc-audio-high(0.994) ref-pack-bitexact,,15627,15627
+325,17119,tvag,c_bhr,15,33,100,10;10,22044;22044,22043.0;16511.7,,ref-pack-bitexact,,8701;12279,8701;12279
+326,17120,tvag,c_shb,13,10,100,0,22046,24738.3,,pc-audio-high(0.989),,12279,12279
+327,17121,tvag,c_shb,13,11,100,1,22049,23355.5,,rule-only pc-code-aligned(x1),,12279,12279
+328,17122,tvag,c_shb,13,12,120,2,22037,22031.2,,rule-only pc-code-consistent,,14759,14759
+329,17123,tvag,c_shb,13,13,127,3;3,22050;22050,22043.0;20800.8,,pc-audio-high(0.979) ref-pack-bitexact,,15627;13185,13185;15627
+330,17125,tvag,c_shb,13,16,100,6,22050,22043.0,,rule-only pc-code-aligned(x4),code: PC calls this slot where PS2 calls 17125; PC WAV holds the wrong recording (was: PC file holds 17126 sound),12279,12279
+331,17126,tvag,c_shb,13,14,110,4,22050,22043.0,,rule-only pc-code-consistent,code: PC calls this slot where PS2 calls 17126; PC WAV holds the wrong recording (was: PC file holds 17127 sound),13519,13519
+332,17127,tvag,c_shb,13,15,110,5;5,22050;22050,22043.0;26214.8,,rule-only pc-code-consistent,code: PC calls this slot where PS2 calls 17127; PC WAV holds the wrong recording (was: PC file holds 17125 sound),13519;13519,13519;13519
+333,17128,tvag,c_shb,13,17,110,7;7,22050;22050,22043.0;27773.4,,pc-audio-high(0.988) ref-pack-bitexact,,13519;8516,13519;8516
+334,17130,tvag,c_ai2,3,10,100,0;0,22050;22050,22043.0;18539.1,,pc-audio-high(0.984),,12279;12279,12279;12279
+335,17131,tvag,c_ai2,3,1,90,1,20000,13347.7,,ref-pack-bitexact,,11038,11038
+336,17132,tvag,c_ai2,3,15,90,2,22048,22043.0,,pc-audio-high(0.989),,11038,11038
+337,17133,tvag,c_ai2,3,55,110,4,22050,22043.0,,pc-audio-high(0.994) ref-pack-bitexact,,13519,13519
+338,17134,tvag,c_ai2,3,55,110,4,22050,22043.0,,pc-audio-high(0.992) ref-pack-bitexact,,13519,13519
+339,17135,tvag,c_ai2,3,27,127,3,20000,21187.5,,ref-pack-bitexact,,15627,15627
+340,17136,tmid,c_ai2,100,0,0,,,,,rule-only pc-loop-table,,,
+341,17140,tvag,c_ap2,14,10,80,0,22050,16511.7,,ref-pack-bitexact,,9798,9798
+342,17141,tvag,c_ap2,14,11,80,1,19995,17800.8,,rule-only pc-code-aligned(x1),,9798,9798
+343,17142,tvag,c_ap2,14,12,127,2,20000,19992.2,,ref-pack-bitexact,,15627,15627
+344,17143,tvag,c_ap2,14,13,80,3;3,22046;22046,13101.6;11015.6,,rule-only pc-code-aligned(x1),,9798;9798,9798;9798
+345,17145,tvag,c_ap2,14,14,110,4;4,22050;22050,27773.4;26214.8,,pc-audio-high(0.990) ref-pack-bitexact,,13519;7452,13519;7452
+346,17146,tvag,c_ap2,14,16,110,5,22050,22043.0,,pc-audio-high(0.995) ref-pack-bitexact,,13519,13519
+347,17147,tvag,c_ap2,14,17,60,6,22050,22043.0,,pc-audio-high(0.995) ref-pack-bitexact,,7317,7317
+348,17148,tvag,c_ap2,14,18,70,5;5,22050;22050,29425.8;41613.3,,pc-audio-high(0.979),,4717;8558,4717;8558
+349,17150,tvag,c_ns2,8,51,40,6,19965,16781.2,,rule-only pc-loop-table,,4837,4837
+350,17151,tmid,c_ns2,100,0,0,,,,,rule-only pc-loop-table,,,
+351,17152,tvag,c_ns2,8,32,127,2,20000,19992.2,,pc-audio-high(0.983) ref-pack-bitexact,,15627,15627
+352,17153,tvag,c_ns2,8,33,127,3,22500,22500.0,,pc-audio-high(0.989) ref-pack-bitexact,,15627,15627
+353,17154,tvag,c_ns2,8,34,127,4,22050,26214.8,,pc-audio-high(0.995),,15627,15627
+354,17155,tvag,c_ns2,8,45,60,5,22050,16511.7,,pc-audio-high(0.988) ref-pack-bitexact,,7317,7317
+355,,unresolved,,,,,,,,,no single PS2 sample (likely sequence render),,,
+356,,unresolved,,,,,,,,,no single PS2 sample (likely sequence render),,,
+357,,unresolved,,,,,,,,,no single PS2 sample (likely sequence render),,,
+358,,unresolved,,,,,,,,,no single PS2 sample (likely sequence render),,,
+359,,unresolved,,,,,,,,,no single PS2 sample (likely sequence render),,,
+360,,unresolved,,,,,,,,,no single PS2 sample (likely sequence render),,,
+361,,unresolved,,,,,,,,,0.3 s silence,,,
+362,,adx,,,,,,,,,"ADX mono 22050 Hz, special-cased in PC code",,,
+363,,adx,,,,,,,,,ADX stereo 48 kHz,,,
+364,,adx,,,,,,,,,ADX stereo 48 kHz,,,
+365,,adx,,,,,,,,,ADX stereo 48 kHz,,,
+366,,aix,,,,,,,,,AIX layered stream,,,
+367,,aix,,,,,,,,,AIX layered stream,,,
+368,,aix,,,,,,,,,AIX layered stream,,,
+369,,aix,,,,,,,,,AIX layered stream,,,
+370,,aix,,,,,,,,,AIX layered stream,,,
+371,,aix,,,,,,,,,AIX layered stream,,,
+372,,aix,,,,,,,,,AIX layered stream,,,
+373,,aix,,,,,,,,,AIX layered stream,,,
+374,,aix,,,,,,,,,AIX layered stream,,,
+375,,aix,,,,,,,,,AIX layered stream,,,
+376,,aix,,,,,,,,,AIX layered stream,,,
+377,,aix,,,,,,,,,AIX layered stream,,,

@@ -1,0 +1,56 @@
+# Nothing derived from Konami game data may be committed: the installer makes it from the user's own discs.
+*.iso
+*.bin
+*.chd
+*.afs
+*.000
+*.bik
+*.pss
+*.tex
+*.bmp
+*.wav
+*.mp3
+*.mp4
+*.opus
+*.png
+*.jpg
+
+# build output and caches
+widescreen-pics/plugin/build/
+__pycache__/
+*.pyc
+dist/
+
+# research material with game captures, dumps or third-party binaries
+hd-fmv-research/*
+
+menu-backgrounds/
+steam006-backup/
+controller/
+widescreen-pics/textures/
+widescreen-pics/logos/
+widescreen-pics/movies/out/
+# sound-RAM / IOP memory dumps and full SPU2 logs (contain or reproduce game audio); results tables are kept
+ps2-audio/measurements/*.xz
+ps2-audio/measurements/*.dat
+ps2-audio/measurements/*.bin
+
+# superseded: built with sh3r-tools (GPL-3.0) and pre-extracted assets; replaced by sh3tex.py / widepics.py
+widescreen-pics/build_pics.py
+widescreen-pics/enc_pic.mjs
+widescreen-pics/install.sh
+ps2-audio/research_load.py
+widescreen-pics/SH3WidePics.txt
+!packaging/icon.png
+dist/
+packaging/build/
+*.spec
+SH3-Restored-Backup*/
+
+# private research material (kept locally, not published)
+ps2-audio/NOTES.md
+ps2-audio/measurements/
+ps2-audio/session_analysis/
+ps2-audio/code_align/
+ps2-audio/test_measurements.py
+ps2-audio/PLAYBACK_SPEC.research.md

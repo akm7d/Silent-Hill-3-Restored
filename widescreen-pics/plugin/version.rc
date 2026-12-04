@@ -1,0 +1,22 @@
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004
+FILETYPE 2
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "SH3 Widescreen Pictures project"
+      VALUE "FileDescription", "SH3 Wide Pictures (dsound proxy)"
+      VALUE "FileVersion", "1.0.0"
+      VALUE "OriginalFilename", "dsound.dll"
+      VALUE "ProductName", "SH3 Wide Pictures"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
